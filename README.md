@@ -39,7 +39,7 @@ ssh-rsa AAAAB3NzaC1yc2EAAAABEQAAAgEA1Pkrd0Zcqzy8FX7/9G4RPec72opIX7rTJ12Zts027ig5
 
 ## Websites
 
-- [ZeroStar.IO](https://zerostar-io.dstace.chatgpt.site) — a knowledge base of foundational zerostars, including Zerostar, KINGSMetaL, and CiaPoD.
+- [ZeroStar.IO](https://zerostar.io/) — a knowledge base of foundational zerostars, including Zerostar, KINGSMetaL, and CiaPoD.
 
 - [Kill-Steel Games LLC](http://killsteelgames.com)
   - A project I started in 2023 in an attempt to stop procrastinating and actually try to bring any of my game ideas to life, after spending many years prioritizing working on things for other people.
