@@ -39,6 +39,9 @@ ssh-rsa AAAAB3NzaC1yc2EAAAABEQAAAgEA1Pkrd0Zcqzy8FX7/9G4RPec72opIX7rTJ12Zts027ig5
 
 ## Websites
 
+- [Nosedive](https://nosedive.dev/)
+  - I built Nosedive because I needed a way to manage context across agent harnesses.
+
 - [ZeroStar.IO](https://zerostar.io/) — a knowledge base of foundational zerostars, including Zerostar, KINGSMetaL, and CiaPoD.
 
 - [Kill-Steel Games LLC](http://killsteelgames.com)
